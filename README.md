@@ -13,8 +13,6 @@
 
 ### Objective
 
-Conduct a comprehensive review of the R packages within the pharmaverse ecosystem to achieve the following goals:
-
 - Gain familiarity with the tools currently used in the pharmaceutical industry.
 - Identify gaps that could be addressed through the development of new packages or tools.
 - Develop expertise in R packages, professional coding practices, and end-to-end workflow examples.
