@@ -1,12 +1,34 @@
-## Open-source tools for biostatistics and clinical data analysis in R
+### Objective
 
-Review and examples of open-sourced tools for biostatistics and clinical data analysis. Based on R packages included in the pharmaverse. 
+Conduct a comprehensive review of the R packages within the pharmaverse ecosystem to achieve the following goals:
 
-### Why use R?
--
+- Gain familiarity with the tools currently used in the pharmaceutical industry.
+- Identify gaps that could be addressed through the development of new packages or tools.
+- Develop expertise in R packages, professional coding practices, and end-to-end workflow examples.
+  
+### Background
 
-### What is the Pharmaverse?
--
+[Pharmaverse](https://pharmaverse.org/) is an open-source ecosystem that brings together R packages designed for clinical trial workflows and regulatory submissions. It aims to eliminate duplication of solutions and tools by openly sharing code and implemented standards throughout the entire workflow, from raw data to regulatory submission.
 
-### Pharmaverse Overview
+This ecosystem follows the guidelines and implements the standards established by [Clinical Data Interchange Standards Consortium (CDISC)](https://www.cdisc.org/), a global nonprofit organization that develops and maintains standards for clinical and medical research. These standards aim to ensure that data are consistent, traceable, and easily exchanged across systems, teams, and regulatory authorities.
 
+One of the most important CDISC standards is the [Study Data Tabulation Model (SDTM)](https://www.cdisc.org/standards/foundational/sdtm), which standardizes data organization and formatting to streamline data collection, management, analysis, and reporting processes.
+
+Another important standard is the [Analysis Data Model (ADaM)](https://www.cdisc.org/standards/foundational/adam), which defines dataset and metadata standards that support the efficient generation, replication, and review of clinical trial statistical analyses. ADaM also ensures traceability between analysis results, analysis datasets, and the data represented in SDTM.
+
+Both standards are required for regulatory submissions to the U.S. Food and Drug Administration (FDA) and Japan's Pharmaceuticals and Medical Devices Agency (PMDA).
+
+### Pharmaverse package categories 
+
+- SDTM
+- ADaM
+- TLGs
+- eSub
+- Metadata
+- Utility
+- Python
+- Developers
+
+### Contents
+
+This repository includes specific examples demonstrating the use of individual packages, as well as end-to-end workflows for clinical data analysis.
