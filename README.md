@@ -1,6 +1,16 @@
 
 # Pharmaverse: Overview and Practical Examples <a href="https://github.com/sebasquirarte/pharmaverse/"><img src="images/pharmaverse_logo.png" align="right" height="120" alt="biostats_logo" /></a>
 
+<!-- badges: start -->
+
+[![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
+[![Pharmaverse](https://img.shields.io/badge/Pharmaverse-Ecosystem-00897B)](https://pharmaverse.org/)
+[![CDISC](https://img.shields.io/badge/CDISC-Standards-0072B2)](https://www.cdisc.org/)
+[![SDTM](https://img.shields.io/badge/SDTM-Clinical_Data-4472C4)](https://www.cdisc.org/standards/foundational/sdtm)
+[![ADaM](https://img.shields.io/badge/ADaM-Analysis_Data-6A5ACD)](https://www.cdisc.org/standards/foundational/adam)
+
+<!-- badges: end -->
+
 ### Objective
 
 Conduct a comprehensive review of the R packages within the pharmaverse ecosystem to achieve the following goals:
