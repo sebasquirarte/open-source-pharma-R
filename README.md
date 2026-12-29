@@ -1,3 +1,6 @@
+
+# Pharmaverse: Overview and Practical Examples <a href="https://github.com/sebasquirarte/pharmaverse/"><img src="images/pharmaverse_logo.png" align="right" height="120" alt="biostats_logo" /></a>
+
 ### Objective
 
 Conduct a comprehensive review of the R packages within the pharmaverse ecosystem to achieve the following goals:
