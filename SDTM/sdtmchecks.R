@@ -1,5 +1,5 @@
 # Pharmaverse: sdtmchecks 
-# Sebastian Quirarte-Justo | Laboratorios Sophia S.A. de C.V.
+# Sebastian Quirarte-Justo
 # Last Updated: December 2026
 
 # https://pharmaverse.github.io/sdtmchecks/index.html
