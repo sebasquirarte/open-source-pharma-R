@@ -29,9 +29,11 @@ Another important standard is the [Analysis Data Model (ADaM)](https://www.cdisc
 
 Both standards are required for regulatory submissions to the U.S. Food and Drug Administration (FDA) and Japan's Pharmaceuticals and Medical Devices Agency (PMDA).
 
-### Pharmaverse Package Categories 
+### Pharmaverse Packages & Categories 
 
 - [SDTM](https://github.com/sebasquirarte/pharmaverse/tree/main/SDTM)
+  - pharmaversesdtm
+  - sdtmchecks
 - ADaM
 - TLGs
 - eSub
