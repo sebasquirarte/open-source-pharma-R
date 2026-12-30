@@ -32,8 +32,8 @@ Both standards are required for regulatory submissions to the U.S. Food and Drug
 ### Pharmaverse Packages & Categories 
 
 - [SDTM](https://github.com/sebasquirarte/pharmaverse/tree/main/SDTM)
-  - pharmaversesdtm
-  - sdtmchecks
+  - [pharmaversesdtm](https://github.com/sebasquirarte/pharmaverse/blob/main/SDTM/pharmaversesdtm.R)
+  - [sdtmchecks](https://github.com/sebasquirarte/pharmaverse/blob/main/SDTM/sdtmchecks.R)
 - ADaM
 - TLGs
 - eSub
