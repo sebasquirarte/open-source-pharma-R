@@ -2,7 +2,7 @@
 # Sebastian Quirarte-Justo
 # Last Updated: December 2026
 
-# https://pharmaverse.github.io/sdtmchecks/index.html
+# https://pharmaverse.github.io/pharmaversesdtm/index.html
 
 # The pharmaversesdtm package provides example SDTM datasets for use in
 # clinical data analysis, testing, and demonstration of pharmaverse packages.
