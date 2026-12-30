@@ -14,17 +14,7 @@ install.packages(c("pharmaversesdtm", "sdtmchecks"))
 library(pharmaversesdtm) # Example SDTM datasets
 library(sdtmchecks) # SDTM data validation
 
-# ---- Sample Datasets ----
-
-# Load SDTM datasets into the global environment
-data("ae", package = "pharmaversesdtm")
-data("dm", package = "pharmaversesdtm")
-data("ds", package = "pharmaversesdtm")
-data("ex", package = "pharmaversesdtm")
-data("lb", package = "pharmaversesdtm")
-data("vs", package = "pharmaversesdtm")
-data("cm", package = "pharmaversesdtm")
-data("mh", package = "pharmaversesdtm")
+# ---- Running a Check ----
 
 # Create sample dataframes from package documentation
 AE <- data.frame(
@@ -42,8 +32,6 @@ DS <- data.frame(
   stringsAsFactors = FALSE
 )
 
-# ---- Running a Check ----
-
 # check_ae_ds_partial_death_dates(AE,DS)
 
 # This check flags records with partial death dates (i.e. length <10) in AE and
@@ -53,7 +41,24 @@ DS <- data.frame(
 
 check_ae_ds_partial_death_dates(AE, DS)
 
-# ---- Running multiple checks ----
+# ---- Running Multiple Checks ----
+
+# Load exammple SDTM datasets from the pharmaversesdtm package
+ae <- pharmaversesdtm::ae # Adverse Events
+cm <- pharmaversesdtm::cm # Concomitant Medication
+dm <- pharmaversesdtm::dm # Demography
+ds <- pharmaversesdtm::ds # Disposition
+eg <- pharmaversesdtm::eg # Electrocardiogram
+ex <- pharmaversesdtm::ex # Exposure
+lb <- pharmaversesdtm::lb # Laboratory Measurements
+mh <- pharmaversesdtm::mh # Medical History
+pc <- pharmaversesdtm::pc # Pharmacokinetic Concentrations
+pp <- pharmaversesdtm::pp # Pharmacokinetic Parameters
+sdg_db <- pharmaversesdtm::sdg_db # SDG
+smq_db <- pharmaversesdtm::smq_db # Standardized MedDRA Queries
+sv <- pharmaversesdtm::sv # Subject Visits
+ts <- pharmaversesdtm::ts # Trial Design
+vs <- pharmaversesdtm::vs # Vital Signs
 
 # Run the checks and save as an object called "myreport"
 myreport <- run_all_checks(
@@ -63,12 +68,9 @@ myreport <- run_all_checks(
   verbose = TRUE
 )
 
-class(myreport) # results in a list object
-names(myreport) # each check result is saved in a slot of the list
-myreport[["check_ae_aedecod"]] # investigate the results of a check
+class(myreport) #results in a list object
+names(myreport) #each check result is saved in a slot of the list
+myreport[["check_ae_aedecod"]] #investigate the results of a check
 
-# Explore results
-names(myreport)
-
-# Examine a specific check
-myreport[["check_ae_aedecod"]]
+# Export report
+report_to_xlsx(res=myreport,outfile="check_report.xlsx")
